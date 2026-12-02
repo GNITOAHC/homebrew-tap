@@ -2,22 +2,22 @@ class MdHtml < Formula
   desc "Lightweight markdown to html converter"
   homepage "https://github.com/gnitoahc/md-html"
   license "MIT"
-  version "0.2.6"
+  version "0.2.7"
 
   # depends_on "go" => :build
   
   if OS.mac?
     if Hardware::CPU.arm?
       url "https://github.com/GNITOAHC/md-html/releases/download/v#{version}/md-html-v#{version}-darwin-arm64.tar.gz"
-      sha256 "c67a77bef015ff5f02f014dd231ea5b70b505d90b54c835e95b4ccc7a931ab52" # darwin-arm64
+      sha256 "9193463899d5610406c17fae89c4d987b79f03270b6c40f787c0f71fd1ccef06" # darwin-arm64
     else
       url "https://github.com/GNITOAHC/md-html/releases/download/v#{version}/md-html-v#{version}-darwin-amd64.tar.gz"
-      sha256 "7b48deef43d4afc3cd278ada35e49e5796d44efe2fa738745f14d70001a63da6" # darwin-amd64
+      sha256 "f49d2bf712166514f5d5c0130a5d650152eebc2242890f9fced850c4835243d9" # darwin-amd64
     end
   elsif OS.linux?
     if Hardware::CPU.intel?
       url "https://github.com/GNITOAHC/md-html/releases/download/v#{version}/md-html-v#{version}-linux-amd64.tar.gz"
-      sha256 "d40c0f97cd5d9c4f966ce4ec7c8c3b5616f607d4f2729a2d0ea664d4f310eab3" # linux-amd64
+      sha256 "664582fc9d294104ab75d6b06c2d86e21a0c01e2af177498e1c01c753269d719" # linux-amd64
     end
   else
     odie "Unsupported platform."
